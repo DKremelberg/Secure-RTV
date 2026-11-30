@@ -1,0 +1,3 @@
+# Exact build-only uv binary wheel for CPython 3.11 on Linux x86_64.
+uv==0.9.18 \
+    --hash=sha256:3332188fd8d96a68e5001409a52156dced910bf1bc41ec3066534cffcd46eb68

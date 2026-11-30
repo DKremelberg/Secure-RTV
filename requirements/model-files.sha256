@@ -1,0 +1,4 @@
+792f6042a645e227f5d71851845dc4098a7338fec9ec55279f88ebbc3527eec7  checkpoints/krea-realtime-video-14b.safetensors
+96b6b242ca1c2f24e9d02cd6596066fab6d310e2d7538f33ae267cb18d957e8f  wan_models/Wan2.1-T2V-1.3B/diffusion_pytorch_model.safetensors
+7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d  wan_models/Wan2.1-T2V-1.3B/models_t5_umt5-xxl-enc-bf16.pth
+38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981  wan_models/Wan2.1-T2V-1.3B/Wan2.1_VAE.pth

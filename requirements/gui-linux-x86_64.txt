@@ -1,0 +1,8 @@
+# Exact trusted-GUI binary wheels for CPython 3.11 on Debian x86_64.
+# Installed with --require-hashes --only-binary=:all:.
+numpy==2.3.5 \
+    --hash=sha256:8cba086a43d54ca804ce711b2a940b16e452807acebe7852ff327f1ecd49b0d4
+PySide6_Essentials==6.11.1 \
+    --hash=sha256:e3ef7027b41e4e55fadb56e3b3257dc8ee92154b639fe67fc4c8e05e9d976c60
+shiboken6==6.11.1 \
+    --hash=sha256:9a8bccfafc8805254cabcfa1edfaf55cd52889f4998c91ad0d9a4433fb1bcdbe

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Secure RTV in research or a demonstration, please cite the software and the underlying Krea Realtime 14B project."
+title: "Secure RTV"
+version: "0.1.29"
+type: software
+authors:
+  - family-names: Kremelberg
+    given-names: David O.
+license: other
+repository-code: "https://github.com/DKremelberg/Secure-RTV"
+date-released: 2026-11-29

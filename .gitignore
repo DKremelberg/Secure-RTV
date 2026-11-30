@@ -1,0 +1,30 @@
+# Runtime environments and downloaded dependencies
+.venv-gui/
+.tools/
+.build-cache/
+vendor/
+models/
+install.json
+.sageattention-verified
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated local build artifacts
+*.part
+*.tmp
+*.log
+
+# User recordings/recovery state
+sessions/
+recordings/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+release-artifacts/
