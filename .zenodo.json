@@ -1,0 +1,20 @@
+{
+  "title": "Secure RTV",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Kremelberg, David O."
+    }
+  ],
+  "version": "0.1.29-archive.1",
+  "access_right": "open",
+  "license": "other-closed",
+  "description": "<p>Archival source snapshot of the existing Secure RTV 0.1.29 research/engineering preview, a native desktop controller for local Krea Realtime 14B text-to-video and image-to-video generation using an offline Bubblewrap worker sandbox. The application version, software, verification files and documentation are unchanged; only Zenodo archival metadata has been added. Original installation assets remain at https://github.com/DKremelberg/Secure-RTV/releases/tag/v0.1.29 . Third-party components retain their own licenses; see THIRD_PARTY_NOTICES.md.</p><p>The project's existing source-available MIT License with Commons Clause License Condition v1.0 (no selling the software) governs reuse. See the exact license in LICENSE in the archive. The generic Zenodo license category is not a new license grant.</p>",
+  "keywords": [
+    "research software",
+    "video generation",
+    "local inference",
+    "sandboxing",
+    "PySide6"
+  ]
+}
